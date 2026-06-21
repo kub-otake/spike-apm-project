@@ -1,0 +1,11 @@
+name: spike-apm-project                  # 必須　：パッケージ識別子
+version: 1.0.0                           # 必須　：パッケージバージョン
+description: spike apm project           # 任意　：パッケージ情報
+targets:                                 # 必須：展開先としてどのエージェント向けに配置するか（今回は.claudeに配置させる）
+  - claude
+dependencies:
+  apm:
+    - kub-otake/shared-agent-package              # 必須　：パッケージ識別子
+    - anthropics/skills/skills/frontend-design    # 必須　：パッケージ 
+    - microsoft/apm-sample-package#v1.0.0         # version pin
+includes: auto
