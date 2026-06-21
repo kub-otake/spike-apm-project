@@ -1,0 +1,65 @@
+lockfile_version: '1'
+generated_at: '2026-06-21T02:32:45.317854+00:00'
+apm_version: 0.21.0
+dependencies:
+- repo_url: anthropics/skills
+  host: github.com
+  resolved_commit: 57546260929473d4e0d1c1bb75297be2fdfa1949
+  virtual_path: skills/frontend-design
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .claude/skills/frontend-design
+  - .claude/skills/frontend-design/LICENSE.txt
+  - .claude/skills/frontend-design/SKILL.md
+  deployed_file_hashes:
+    .claude/skills/frontend-design/LICENSE.txt: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
+    .claude/skills/frontend-design/SKILL.md: sha256:1608ea77fbb6fc30d13a97d12cfa8ebf31358d40f0dd97beed24829d6b3f45dd
+  content_hash: sha256:4eabc66183767153e404b39d1b839b1c37f2d82d86f0a0d7e880a579d8d62336
+- repo_url: kub-otake/shared-agent-package
+  host: github.com
+  resolved_commit: 716a1e9009350a08980318231d2b87d3143f18a4
+  package_type: apm_package
+  deployed_files:
+  - .claude/agents/sample-agent.md
+  - .claude/rules/sample.md
+  - .claude/skills/grill-me
+  - .claude/skills/grill-me/SKILL.md
+  deployed_file_hashes:
+    .claude/agents/sample-agent.md: sha256:b36adb3a97282e5cfb707e55f069caa03c74eac81f09c8a16e91b518120b22e0
+    .claude/rules/sample.md: sha256:188d5991072a6018b8548d3f41bba71c68a26224dcb87082b10df601a9e8eb78
+    .claude/skills/grill-me/SKILL.md: sha256:2630167f799732d4b3bb873b87729215359b79112f936594bf8286cbace21030
+  content_hash: sha256:ee41753d4accdf10df96f7da4f11209ef433d3c406be4f34dcd6fe72ed9b066b
+- repo_url: microsoft/apm-sample-package
+  host: github.com
+  resolved_commit: fb2851683be0e0e7711421d518bd8dba23b0b1f6
+  resolved_ref: v1.0.0
+  package_type: apm_package
+  deployed_files:
+  - .claude/agents/design-reviewer.md
+  - .claude/commands/accessibility-audit.md
+  - .claude/commands/design-review.md
+  - .claude/rules/design-standards.md
+  - .claude/skills/style-checker
+  - .claude/skills/style-checker/SKILL.md
+  deployed_file_hashes:
+    .claude/agents/design-reviewer.md: sha256:616988766ebc7d42cc6f599a17d1ad3ab8164e139fad82e111af5441fe3986cb
+    .claude/commands/accessibility-audit.md: sha256:6d5c7d5d0038683e5658f4a90cdee61b2fc3a27b3023fc63ed6649d1ea6b6b92
+    .claude/commands/design-review.md: sha256:ed0741675cb37dd3fe77fbd199800582f745b4ee84e34ce6a92b8eb0bd6d7b81
+    .claude/rules/design-standards.md: sha256:5756b425ca79c83912e67102b32d623192bef7349ee7696275312b92c283a05e
+    .claude/skills/style-checker/SKILL.md: sha256:1142700284d253c15e561434362ae6203db08e41ef07e7082386df3651738829
+  content_hash: sha256:744cca54cc8ff7ca90aa1dd621c2f98c6291cd793815afe8518001cc94b8aba9
+- repo_url: github/awesome-copilot
+  host: github.com
+  resolved_commit: 251f416b6d3aa12837b10536e6f9bdd67f482ff7
+  virtual_path: skills/review-and-refactor
+  is_virtual: true
+  depth: 2
+  resolved_by: microsoft/apm-sample-package
+  package_type: claude_skill
+  deployed_files:
+  - .claude/skills/review-and-refactor
+  - .claude/skills/review-and-refactor/SKILL.md
+  deployed_file_hashes:
+    .claude/skills/review-and-refactor/SKILL.md: sha256:95b48ed4b137777ddc87b77cb0873ed7f485141a517825e71af1a984cf5a6cd6
+  content_hash: sha256:9236d06a1500089ddb46975b866e9a63478e502afe7095b1980c618678a7c7fe
